@@ -24,6 +24,16 @@ resource "aws_instance" "public_instance" {
   tags = {
     Name = "${each.value}-${local.sufix}"
   }
+
+  # provisioner "remote-exec" {
+  #   inline = [ "echo 'Hello world' > ~/saludo.txt" ]
+  #   connection {
+  #     type = "ssh"
+  #     host = self.public_ip
+  #     user = "ubuntu"
+  #     private_key = var.ssh_private_key
+  #   }
+  # }
 }
 
 resource "aws_instance" "public_instance_monitoring" {

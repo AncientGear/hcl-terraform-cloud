@@ -87,3 +87,7 @@ variable "access_key" {
 variable "secret_key" {
   description = "AWS secret key"
 }
+
+variable "ssh_private_key" {
+  description = "SSH private key for accessing instances"
+}
