@@ -79,3 +79,11 @@ variable "sg_rules_public_instance" {
   description = "List of all rules in SG for public instance"
   type = list(map(string))
 }
+
+variable "access_key" {
+  description = "AWS access key"
+}
+
+variable "secret_key" {
+  description = "AWS secret key"
+}
