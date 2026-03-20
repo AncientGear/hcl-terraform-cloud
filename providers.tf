@@ -1,0 +1,21 @@
+terraform {
+  required_providers {
+    aws = {
+      source  = "hashicorp/aws"
+      version = ">=6.32.1, <=6.34.0, != 6.33.0"
+    }
+    random = {
+      source  = "hashicorp/random"
+      version = "3.8.1"
+    }
+  }
+
+  required_version = "~>1.12.0"
+}
+
+provider "aws" {
+  region = "us-east-1"
+  default_tags {
+    tags = var.tags
+  }
+}

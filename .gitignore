@@ -1,0 +1,7 @@
+.terraform
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+public_instance_ip_destroyed.txt
+public_instance_ip.txt
+*.pem
